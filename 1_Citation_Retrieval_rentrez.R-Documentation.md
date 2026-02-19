@@ -1,4 +1,4 @@
-# Supplementary_Code_1_Citation_Retrieval_rentrez.R Documentation
+# 1_Citation_Retrieval_rentrez.R Documentation
 
 ## 1. Conceptual Framework and Limitations
 This guide aims to transform the PubMed database from a mere literature search engine into a structured network where the organic connections between scientific publications can be analyzed. The core logic of the algorithm is to model each article as a node and each citation as an edge (link) connecting these nodes.
